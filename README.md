@@ -1,2 +1,2 @@
 # DriveLabs
-A telemetry logger for iRacing
+A Java based telemetry logger for iRacing
